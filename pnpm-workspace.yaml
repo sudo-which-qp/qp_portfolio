@@ -10,3 +10,4 @@ peerDependencyRules:
 allowBuilds:
   "@swc/core": true
   esbuild: true
+  workerd: true
