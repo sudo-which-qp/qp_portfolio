@@ -14,7 +14,8 @@
     "check": "pnpm run lint && pnpm run typecheck && pnpm run build",
     "build": "react-router build",
     "preview": "vite preview",
-    "deploy": "pnpm run build && wrangler deploy"
+    "deploy": "pnpm run build && wrangler deploy",
+    "prepare": "husky"
   },
   "dependencies": {
     "@chakra-ui/react": "^3.34.0",
@@ -43,6 +44,7 @@
     "@vitejs/plugin-react-swc": "^4.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "globals": "^17.4.0",
+    "husky": "^9.1.7",
     "tsx": "^4.21.0",
     "typescript": "~7.0.2",
     "vite": "8.2.1",
