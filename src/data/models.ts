@@ -1,17 +1,17 @@
 export interface ProjectDetails {
-    id: number,
-    title: string,
-    slug: string,
-    type: string,
-    description: string,
-    tech_stack: string[],
-    role: string,
-    features: string[],
-    challenges_and_learnings: string,
-    links: ProjectLink,
-    thumbnail: string,
-    screenshots: string[],
-    tags: string[],
+	id: number;
+	title: string;
+	slug: string;
+	type: string;
+	description: string;
+	tech_stack: string[];
+	role: string;
+	features: string[];
+	challenges_and_learnings: string;
+	links: ProjectLink;
+	thumbnail: string;
+	screenshots: string[];
+	tags: string[];
 }
 
 /*
@@ -28,24 +28,24 @@ export interface ProjectDetails {
  * }
  */
 export interface Paper {
-    id: number,
-    title: string,
-    authors: string,
-    venue: string,
-    year: number,
-    status: "reading" | "finished",
-    topic: string,
-    note?: string,
+	id: number;
+	title: string;
+	authors: string;
+	venue: string;
+	year: number;
+	status: "reading" | "finished";
+	topic: string;
+	note?: string;
 }
 
 export interface PathStep {
-    id: number,
-    title: string,
-    status: string,
+	id: number;
+	title: string;
+	status: string;
 }
 
 interface ProjectLink {
-    github: string;
-    live_demo: string;
-    video_demo?: string;
+	github: string;
+	live_demo: string;
+	video_demo?: string;
 }

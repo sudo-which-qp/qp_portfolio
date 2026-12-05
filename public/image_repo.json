@@ -1,90 +1,90 @@
 [
-    {
-        "id": 1,
-        "image": "s1.avif"
-    },
-    {
-        "id": 2,
-        "image": "s2.avif"
-    },
-    {
-        "id": 3,
-        "image": "s3.avif"
-    },
-    {
-        "id": 4,
-        "image": "s4.avif"
-    },
-    {
-        "id": 5,
-        "image": "s5.avif"
-    },
-    {
-        "id": 6,
-        "image": "s6.avif"
-    },
-    {
-        "id": 7,
-        "image": "s7.avif"
-    },
-    {
-        "id": 8,
-        "image": "s8.avif"
-    },
-    {
-        "id": 9,
-        "image": "s9.avif"
-    },
-    {
-        "id": 10,
-        "image": "s10.avif"
-    },
-    {
-        "id": 11,
-        "image": "s11.avif"
-    },
-    {
-        "id": 12,
-        "image": "s12.avif"
-    },
-    {
-        "id": 13,
-        "image": "s13.avif"
-    },
-    {
-        "id": 14,
-        "image": "s14.avif"
-    },
-    {
-        "id": 15,
-        "image": "s15.avif"
-    },
-    {
-        "id": 16,
-        "image": "s16.avif"
-    },
-    {
-        "id": 17,
-        "image": "s17.avif"
-    },
-    {
-        "id": 18,
-        "image": "s18.avif"
-    },
-    {
-        "id": 19,
-        "image": "s19.avif"
-    },
-    {
-        "id": 20,
-        "image": "s20.avif"
-    },
-    {
-        "id": 21,
-        "image": "s21.avif"
-    },
-    {
-        "id": 23,
-        "image": "s23.avif"
-    }
+	{
+		"id": 1,
+		"image": "s1.avif"
+	},
+	{
+		"id": 2,
+		"image": "s2.avif"
+	},
+	{
+		"id": 3,
+		"image": "s3.avif"
+	},
+	{
+		"id": 4,
+		"image": "s4.avif"
+	},
+	{
+		"id": 5,
+		"image": "s5.avif"
+	},
+	{
+		"id": 6,
+		"image": "s6.avif"
+	},
+	{
+		"id": 7,
+		"image": "s7.avif"
+	},
+	{
+		"id": 8,
+		"image": "s8.avif"
+	},
+	{
+		"id": 9,
+		"image": "s9.avif"
+	},
+	{
+		"id": 10,
+		"image": "s10.avif"
+	},
+	{
+		"id": 11,
+		"image": "s11.avif"
+	},
+	{
+		"id": 12,
+		"image": "s12.avif"
+	},
+	{
+		"id": 13,
+		"image": "s13.avif"
+	},
+	{
+		"id": 14,
+		"image": "s14.avif"
+	},
+	{
+		"id": 15,
+		"image": "s15.avif"
+	},
+	{
+		"id": 16,
+		"image": "s16.avif"
+	},
+	{
+		"id": 17,
+		"image": "s17.avif"
+	},
+	{
+		"id": 18,
+		"image": "s18.avif"
+	},
+	{
+		"id": 19,
+		"image": "s19.avif"
+	},
+	{
+		"id": 20,
+		"image": "s20.avif"
+	},
+	{
+		"id": 21,
+		"image": "s21.avif"
+	},
+	{
+		"id": 23,
+		"image": "s23.avif"
+	}
 ]

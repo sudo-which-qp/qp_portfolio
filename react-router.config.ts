@@ -1,7 +1,7 @@
 import type { Config } from "@react-router/dev/config";
 
 export default {
-  appDirectory: "src",
-  ssr: true,
-  prerender: ["/"],
+	appDirectory: "src",
+	ssr: true,
+	prerender: ["/"],
 } satisfies Config;

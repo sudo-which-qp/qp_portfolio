@@ -25,7 +25,7 @@ jobs:
       - name: Install
         run: pnpm install --frozen-lockfile
         env:
-          HUSKY: 0   # skip git hooks in CI
+          HUSKY: 0 # skip git hooks in CI
 
       - name: Lint
         run: pnpm run lint
