@@ -6,7 +6,13 @@
 		"useIgnoreFile": true
 	},
 	"files": {
-		"includes": ["**", "!cli"],
+		"includes": [
+			"**",
+			"!cli",
+			"!**/worker-configuration.d.ts",
+			"!**/workers/env.d.ts",
+			"!**/.react-router"
+		],
 		"ignoreUnknown": false
 	},
 	"formatter": {

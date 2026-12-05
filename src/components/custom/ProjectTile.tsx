@@ -1,16 +1,16 @@
 import {
-	Box,
-	Flex,
-	Image,
-	Text,
 	Badge,
-	List,
-	Link,
+	Box,
 	Button,
+	Flex,
 	Icon,
+	Image,
+	Link,
+	List,
+	Text,
 } from "@chakra-ui/react";
-import { ProjectDetails } from "@/data/models.ts";
 import { LuCircleCheck } from "react-icons/lu";
+import type { ProjectDetails } from "@/data/models.ts";
 
 function ProjectTile(props: ProjectDetails) {
 	return (
@@ -46,7 +46,7 @@ function ProjectTile(props: ProjectDetails) {
 								direction="row"
 							>
 								{props.tech_stack.map((techS) => (
-									<Badge mr={2} padding={2}>
+									<Badge key={techS} mr={2} padding={2}>
 										{techS}
 									</Badge>
 								))}
@@ -59,7 +59,7 @@ function ProjectTile(props: ProjectDetails) {
 							</Text>
 							<List.Root gap="2" variant="plain" align="center">
 								{props.features.map((feature) => (
-									<List.Item>
+									<List.Item key={feature}>
 										<Icon
 											as={LuCircleCheck}
 											boxSize={[4, 4]} // ✅ TypeScript friendly

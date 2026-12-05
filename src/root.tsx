@@ -1,14 +1,14 @@
 import { StrictMode } from "react";
 import {
+	Links,
+	type LinksFunction,
+	Meta,
 	Outlet,
 	Scripts,
 	ScrollRestoration,
-	Meta,
-	Links,
-	type LinksFunction,
 } from "react-router";
-import { Provider } from "@/components/ui/provider";
 import favicon from "@/assets/qp.jpg";
+import { Provider } from "@/components/ui/provider";
 
 export const links: LinksFunction = () => [
 	{ rel: "icon", type: "image/jpeg", href: favicon },

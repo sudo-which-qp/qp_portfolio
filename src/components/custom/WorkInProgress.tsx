@@ -1,4 +1,4 @@
-import { Flex, Box, Image, Text } from "@chakra-ui/react";
+import { Box, Flex, Image, Text } from "@chakra-ui/react";
 
 function WorkInProgress() {
 	return (
